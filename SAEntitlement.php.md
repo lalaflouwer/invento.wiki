@@ -1,0 +1,1 @@
+In order to pass the Entire Table as $_POST, you would need to wrap it within FORM. Follow register.php for inspiration.
